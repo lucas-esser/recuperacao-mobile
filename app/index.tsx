@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, StyleSheet, View } from 'react-native';
 import { Link } from 'expo-router';
+import Text from '../components/AppText';
 
 const frutas = [
   { id: '1', nome: 'Maçã' },
@@ -15,9 +16,7 @@ export default function Inicio() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.eyebrow}>ATIVIDADE • REACT NATIVE</Text>
-      <Text style={styles.title}>Olá! 👋</Text>
-      <Text style={styles.subtitle}>Pratique interação, listas e navegação.</Text>
+      <Text style={styles.title}>Olá!</Text>
 
       <View style={styles.card}>
         <Text style={styles.sectionTitle}>Uma mensagem para você</Text>
@@ -59,20 +58,18 @@ export default function Inicio() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, paddingHorizontal: 24, paddingTop: 64, paddingBottom: 28 },
-  eyebrow: { color: '#738276', fontSize: 11, fontWeight: '800', letterSpacing: 2 },
-  title: { color: '#183A2B', fontSize: 38, fontWeight: '800', marginTop: 10 },
-  subtitle: { color: '#758078', fontSize: 15, marginTop: 6, marginBottom: 24 },
-  card: { backgroundColor: '#FFFFFF', borderRadius: 22, padding: 20, marginBottom: 16, shadowColor: '#183A2B', shadowOpacity: 0.06, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 2 },
-  sectionTitle: { color: '#183A2B', fontSize: 17, fontWeight: '700', marginBottom: 14 },
-  button: { backgroundColor: '#287A50', borderRadius: 13, alignItems: 'center', paddingVertical: 14 },
+  title: { color: '#123B70', fontSize: 38, fontWeight: '800', marginTop: 10, marginBottom: 24 },
+  card: { backgroundColor: '#FFFFFF', borderRadius: 22, padding: 20, marginBottom: 16, shadowColor: '#183A5A', shadowOpacity: 0.08, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 2 },
+  sectionTitle: { color: '#173F70', fontSize: 17, fontWeight: '700', marginBottom: 14 },
+  button: { backgroundColor: '#2878C8', borderRadius: 13, alignItems: 'center', paddingVertical: 14 },
   pressed: { opacity: 0.82 },
   buttonText: { color: '#FFFFFF', fontWeight: '700', fontSize: 15 },
-  message: { color: '#287A50', fontWeight: '700', textAlign: 'center', marginTop: 14, fontSize: 15 },
-  listRow: { flexDirection: 'row', alignItems: 'center', borderTopWidth: 1, borderTopColor: '#EEF1ED', paddingVertical: 12 },
-  index: { width: 36, color: '#95A198', fontSize: 12, fontWeight: '700' },
-  rowText: { flex: 1, color: '#314238', fontSize: 15, fontWeight: '600' },
-  fruitIcon: { color: '#7CAF69', fontSize: 14 },
-  secondaryButton: { backgroundColor: '#E7F0E7', borderRadius: 15, alignItems: 'center', paddingVertical: 16, marginTop: 2 },
-  secondaryButtonText: { color: '#24583C', fontWeight: '700', fontSize: 15 },
-  footer: { marginTop: 'auto', paddingTop: 20, textAlign: 'center', color: '#A0AAA2', letterSpacing: 2, fontSize: 10, fontWeight: '700' },
+  message: { color: '#246DB3', fontWeight: '700', textAlign: 'center', marginTop: 14, fontSize: 15 },
+  listRow: { flexDirection: 'row', alignItems: 'center', borderTopWidth: 1, borderTopColor: '#E5EDF7', paddingVertical: 12 },
+  index: { width: 36, color: '#8297B0', fontSize: 12, fontWeight: '700' },
+  rowText: { flex: 1, color: '#304967', fontSize: 15, fontWeight: '600' },
+  fruitIcon: { color: '#5A9BDB', fontSize: 14 },
+  secondaryButton: { backgroundColor: '#E3EFFB', borderRadius: 15, alignItems: 'center', paddingVertical: 16, marginTop: 2 },
+  secondaryButtonText: { color: '#20558D', fontWeight: '700', fontSize: 15 },
+  footer: { marginTop: 'auto', paddingTop: 20, textAlign: 'center', color: '#8A9CB1', letterSpacing: 2, fontSize: 10, fontWeight: '700' },
 });
