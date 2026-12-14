@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Frutas e Produtos",
+    "slug": "frutas-produtos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "frutasprodutos",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
